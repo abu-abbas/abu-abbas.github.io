@@ -1,5 +1,14 @@
 # Worklog
 
+## 2026-11-29 14:50 WIB
+- When: 2026-11-29 14:50 WIB
+- Done:
+  - Tagline tanpa Laravel/Vue, tambah antusias AI coding agent.
+  - CV dua bahasa: `cvData.id.json` dan `cvData.en.json` (simple English), tombol ID/EN, `?lang=en`.
+- Next:
+  - Tambah project P3K PW, EDF, bom-mastery, sistem akademis setelah ada deskripsi.
+- Ref: branch `claude/project-thread-p0d31n`
+
 ## 2026-11-29 14:45 WIB
 - When: 2026-11-29 14:45 WIB
 - Done:

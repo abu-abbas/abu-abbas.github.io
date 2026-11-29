@@ -6,7 +6,7 @@
 - PDF export uses `html-to-image` + `jspdf` (bundled, no CDN). Fonts (IBM Plex) are self-hosted via `@fontsource`.
 
 ## Data Structure
-- CV content is stored in `src/data/cvData.json`.
+- CV content is stored per language in `src/data/cvData.id.json` and `src/data/cvData.en.json` (keep both in sync; English stays simple).
 - Typed access is defined in `src/data/cvData.ts`.
 - `App.vue` consumes data from `cvData.ts` (not hardcoded inline objects).
 

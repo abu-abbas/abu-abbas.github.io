@@ -1,0 +1,114 @@
+{
+  "name": "Wibowo Sulistiyo",
+  "tagline": "Full Stack Developer. I build big internal systems for the Jakarta government. I like clean code that is easy to change. I use AI coding tools to work faster.",
+  "labels": {
+    "experience": "Work Experience",
+    "projects": "Selected Projects",
+    "contact": "Contact",
+    "skills": "Skills",
+    "education": "Education",
+    "interests": "Interests"
+  },
+  "contact": {
+    "email": "wibowo.sulistiyo@gmail.com",
+    "phone": "(+62) 813 1139 4800",
+    "github": "github.com/abu-abbas",
+    "linkedin": "linkedin.com/in/wibowo-sulistiyo",
+    "website": "abu-abbas.github.io"
+  },
+  "experiences": [
+    {
+      "company": "Jakarta Provincial Government",
+      "roles": [
+        {
+          "title": "Software Programmer",
+          "period": "Dec 2019 - Present"
+        }
+      ],
+      "bullets": [
+        "Build and look after big internal systems with Laravel and Vue.js.",
+        "Made the starter template for new projects: folders, setup, and CI/CD.",
+        "Build features and REST APIs. Moved the UI from Bootstrap to Tailwind CSS and started using TypeScript.",
+        "Work with the IT team to fix bugs, make apps faster, and release new features.",
+        "Help junior developers and keep the team's code clean."
+      ]
+    },
+    {
+      "company": "PT Tabel Data Informatika",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Nov 2017 - Dec 2018"
+        }
+      ],
+      "bullets": [
+        "Built an asset management system for the Jakarta government (as a vendor).",
+        "Built the KSD Monev monitoring system for the Jakarta government (as a vendor)."
+      ]
+    },
+    {
+      "company": "PT Bank Bukopin Tbk",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Jun 2014 - Jun 2016"
+        }
+      ],
+      "bullets": ["Built applications for the e-channel division."]
+    },
+    {
+      "company": "PT Raksa Baksya Sandika",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Mar 2012 - Jun 2014"
+        }
+      ],
+      "bullets": ["Built software for laboratory systems."]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Languages & Scripting",
+      "content": "PHP, Rust, Go, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
+    },
+    {
+      "title": "Frameworks & Frontend",
+      "content": "Laravel, Vue.js, Tailwind CSS, Bootstrap, RESTful API"
+    },
+    {
+      "title": "Backend & Architecture",
+      "content": "Clean Architecture, Microservices, Distributed Queues (Redis/RabbitMQ), Performance Tuning"
+    },
+    {
+      "title": "Infrastructure & CLI",
+      "content": "Linux/Unix, Docker, Git, Vim, Custom CLI Tooling, CI/CD Pipelines"
+    }
+  ],
+  "selectedProjects": [
+    {
+      "title": "SIMPEG",
+      "description": "Syncs acting staff (Plt) data and job history in the staff system."
+    },
+    {
+      "title": "New e-Office",
+      "description": "Internal office app for the Jakarta government, built with Laravel and Vue.js."
+    },
+    {
+      "title": "Database Workbench (Rust + GPUI)",
+      "description": "Desktop database tool like Toad for Oracle: connections, tables, SQL editor, export results, and explain plan. Still in progress."
+    }
+  ],
+  "education": {
+    "school": "Universitas Budi Luhur Jakarta",
+    "degree": "Bachelor of Computer Science, Information Technology"
+  },
+  "interests": [
+    "AI-assisted development",
+    "Clean architecture",
+    "Desktop apps in Rust",
+    "Developer tools",
+    "Clean, simple UI",
+    "SQL performance"
+  ]
+}
