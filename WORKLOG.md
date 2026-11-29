@@ -1,5 +1,16 @@
 # Worklog
 
+## 2026-11-29 14:17 WIB
+- When: 2026-11-29 14:17 WIB
+- Done:
+  - Update pengalaman Pemprov DKI (Software Programmer, Des 2019 - sekarang) sesuai LinkedIn.
+  - Ganti tagline jadi Full Stack Developer (Laravel & Vue.js).
+  - Tambah grup skill Frameworks & Frontend.
+- Next:
+  - Ganti selected projects dan interests yang masih isi template.
+  - Deploy ke `main` via `yarn deploy:manual`.
+- Ref: branch `claude/project-thread-p0d31n`
+
 ## 2026-11-29 14:20 WIB
 - When: 2026-11-29 14:20 WIB
 - Done:
