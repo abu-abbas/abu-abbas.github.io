@@ -7,17 +7,32 @@
  * print and PDF export all render this same sheet, so the output is
  * identical everywhere. Colors live here as tokens.
  */
+/* Light: white and gray */
 :root {
-  /* Warm Ivory x Forest Green x Tangerine */
-  --ink: #1f2420;
-  --ink-2: #3b423d;
-  --muted: #646b64;
-  --accent: #245c3f;
-  --pop: #e2742b;
-  --ivory: #f6f1e6;
-  --rule: #ddd5c4;
-  --paper: #fffdf8;
-  --desk: #e9e4d8;
+  --ink: #1d1d1f;
+  --ink-2: #3f3f46;
+  --muted: #6b6b73;
+  --accent: #27272a;
+  --pop: #a1a1aa;
+  --ivory: #f4f4f5;
+  --rule: #e4e4e7;
+  --paper: #ffffff;
+  --desk: #e4e4e7;
+  --sheet-shadow: rgb(0 0 0 / 0.12);
+}
+
+/* Dark: charcoal grays. Screen only; print and PDF always use light. */
+:root[data-theme='dark'] {
+  --ink: #f4f4f5;
+  --ink-2: #c8c8cd;
+  --muted: #9a9aa2;
+  --accent: #e4e4e7;
+  --pop: #71717a;
+  --ivory: #262629;
+  --rule: #3f3f46;
+  --paper: #1c1c1e;
+  --desk: #111113;
+  --sheet-shadow: rgb(0 0 0 / 0.5);
 }
 
 [v-cloak] {
@@ -113,7 +128,7 @@ body {
   overflow: hidden;
   transform-origin: top left;
   background: var(--paper);
-  box-shadow: 0 1px 3px rgb(31 36 32 / 0.14);
+  box-shadow: 0 1px 3px var(--sheet-shadow);
   display: flex;
   flex-direction: column;
   -webkit-print-color-adjust: exact;
@@ -327,6 +342,18 @@ body {
 /* ---------- Print ---------- */
 
 @media print {
+  :root[data-theme='dark'] {
+    --ink: #1d1d1f;
+    --ink-2: #3f3f46;
+    --muted: #6b6b73;
+    --accent: #27272a;
+    --pop: #a1a1aa;
+    --ivory: #f4f4f5;
+    --rule: #e4e4e7;
+    --paper: #ffffff;
+    --desk: #e4e4e7;
+    --sheet-shadow: rgb(0 0 0 / 0.12);
+  }
   @page {
     size: A4;
     margin: 0;

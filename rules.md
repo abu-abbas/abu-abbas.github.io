@@ -14,7 +14,7 @@
 - The CV is a fixed A4 sheet (794 x 1123 px) in `App.vue`; screen, print and PDF render the same sheet.
 - On narrow screens the sheet is scaled down with CSS transform; print and export always use scale 1.
 - Content must fit one A4 page: check that `#cv-sheet` scrollHeight stays at 1123 after content changes.
-- Colors are CSS tokens in `src/style.css` (Warm Ivory x Forest Green x Tangerine). No dark mode.
+- Colors are CSS tokens in `src/style.css`: white/gray light theme, charcoal dark theme. Dark is screen only; print and PDF always use light.
 
 ## Lint And Format
 - ESLint + Prettier are configured.

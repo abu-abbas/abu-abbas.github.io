@@ -1,5 +1,14 @@
 # Worklog
 
+## 2026-11-29 14:45 WIB
+- When: 2026-11-29 14:45 WIB
+- Done:
+  - Palet diganti putih/abu-abu (hijau dan tangerine dibuang).
+  - Dark theme balik (abu-abu gelap), cuma buat layar; print dan PDF selalu terang.
+- Next:
+  - Tambah project P3K PW, EDF, bom-mastery, sistem akademis setelah ada deskripsi.
+- Ref: branch `claude/project-thread-p0d31n`
+
 ## 2026-11-29 14:40 WIB
 - When: 2026-11-29 14:40 WIB
 - Done:

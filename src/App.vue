@@ -2,6 +2,40 @@
   <div id="app" v-cloak>
     <div class="desk">
       <div class="toolbar no-print">
+        <button
+          @click="toggleTheme"
+          :title="isDark ? 'Tema terang' : 'Tema gelap'"
+          class="tool-btn"
+        >
+          <svg
+            v-if="isDark"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.364l-.707.707M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+            />
+          </svg>
+          <svg
+            v-else
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+            />
+          </svg>
+        </button>
         <button @click="printCV" title="Cetak" class="tool-btn">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -133,6 +167,35 @@ const sheet = ref<HTMLElement | null>(null);
 const scale = ref(1);
 const exporting = ref(false);
 
+// Dark theme is for viewing only: print (see style.css) and PDF export
+// always use the light sheet.
+const THEME_KEY = 'cv-theme-wibowo';
+const isDark = ref(false);
+const applyTheme = () => {
+  document.documentElement.dataset.theme = isDark.value ? 'dark' : 'light';
+};
+const toggleTheme = () => {
+  isDark.value = !isDark.value;
+  applyTheme();
+  try {
+    localStorage.setItem(THEME_KEY, isDark.value ? 'dark' : 'light');
+  } catch {
+    /* storage unavailable */
+  }
+};
+const loadTheme = () => {
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem(THEME_KEY);
+  } catch {
+    /* storage unavailable */
+  }
+  isDark.value = saved
+    ? saved === 'dark'
+    : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme();
+};
+
 const fitToViewport = () => {
   const available = window.innerWidth - 32;
   scale.value = Math.min(1, available / A4_W);
@@ -153,6 +216,7 @@ const downloadPDF = async () => {
   exporting.value = true;
   const prevScale = scale.value;
   scale.value = 1;
+  document.documentElement.dataset.theme = 'light';
   try {
     await document.fonts.ready;
     await new Promise((r) => setTimeout(r, 50));
@@ -176,11 +240,13 @@ const downloadPDF = async () => {
     alert('PDF Export gagal. Buka Console untuk detail error.');
   } finally {
     scale.value = prevScale;
+    applyTheme();
     exporting.value = false;
   }
 };
 
 onMounted(() => {
+  loadTheme();
   fitToViewport();
   window.addEventListener('resize', fitToViewport);
 });
