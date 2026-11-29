@@ -17,6 +17,9 @@
     "format:check": "prettier . --check"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.1.1",
+    "@fontsource/ibm-plex-sans": "5.1.1",
+    "html-to-image": "1.11.11",
     "jspdf": "^4.1.0",
     "vue": "^3.4.38"
   },

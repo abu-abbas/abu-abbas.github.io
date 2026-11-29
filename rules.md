@@ -3,19 +3,18 @@
 ## Stack
 - Vue 3 + TypeScript + Vite.
 - Tailwind via build pipeline (`postcss` + `tailwind.config.js`), not CDN.
-- `html2pdf.js` still loaded from CDN for PDF generation.
+- PDF export uses `html-to-image` + `jspdf` (bundled, no CDN). Fonts (IBM Plex) are self-hosted via `@fontsource`.
 
 ## Data Structure
 - CV content is stored in `src/data/cvData.json`.
 - Typed access is defined in `src/data/cvData.ts`.
 - `App.vue` consumes data from `cvData.ts` (not hardcoded inline objects).
 
-## PDF Export Behavior
-- Export is forced to light mode.
-- Print is also forced to light mode, then restored to previous theme.
-- PDF export uses a clone strategy in `downloadPDF()` with explicit width/height constraints.
-- Interests text uses a fallback in clone to avoid last-section rendering loss.
-- Current export is tuned for smaller file size (JPEG + compression).
+## Layout, Print And PDF (WYSIWYG)
+- The CV is a fixed A4 sheet (794 x 1123 px) in `App.vue`; screen, print and PDF render the same sheet.
+- On narrow screens the sheet is scaled down with CSS transform; print and export always use scale 1.
+- Content must fit one A4 page: check that `#cv-sheet` scrollHeight stays at 1123 after content changes.
+- Colors are CSS tokens in `src/style.css` (Warm Ivory x Forest Green x Tangerine). No dark mode.
 
 ## Lint And Format
 - ESLint + Prettier are configured.
