@@ -6,7 +6,7 @@
   - Redesign CV jadi lembar A4 tetap: layar, print, dan PDF hasilnya sama persis.
   - Palet baru Warm Ivory x Forest Green x Tangerine, font IBM Plex (self-hosted).
   - PDF export pindah ke `html-to-image` + `jspdf`, hapus html2pdf CDN dan dark mode.
-  - Ganti project template dengan SIPKD, SIMPEG, New e-Office, Database Workbench; update interests.
+  - Ganti project template dengan SIMPEG, New e-Office, Database Workbench; update interests.
 - Next:
   - Review isi project dan skill (Go, Redis/RabbitMQ) oleh pemilik CV.
 - Ref: branch `claude/project-thread-p0d31n`

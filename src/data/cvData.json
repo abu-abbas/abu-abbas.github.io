@@ -79,10 +79,6 @@
   ],
   "selectedProjects": [
     {
-      "title": "SIPKD",
-      "description": "Integrasi API dan pengembangan fitur untuk sistem informasi pengelolaan keuangan daerah."
-    },
-    {
       "title": "SIMPEG",
       "description": "Sinkronisasi data Plt dan riwayat pekerjaan pegawai pada sistem informasi kepegawaian."
     },
