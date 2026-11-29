@@ -1,6 +1,6 @@
 {
   "name": "Wibowo Sulistiyo",
-  "tagline": "Backend Specialist & CLI Enthusiast focused on high-performance systems, distributed architecture, and terminal-based automation.",
+  "tagline": "Full Stack Developer (Laravel & Vue.js) yang membangun sistem internal pemerintahan berskala besar dengan arsitektur yang modular, terukur, dan mudah dipelihara.",
   "contact": {
     "email": "wibowo.sulistiyo@gmail.com",
     "phone": "(+62) 813 1139 4800",
@@ -13,19 +13,16 @@
       "company": "Pemprov DKI Jakarta",
       "roles": [
         {
-          "title": "Senior Software Engineer",
-          "period": "Jan 2024 - Sekarang"
-        },
-        {
-          "title": "Software Engineer",
-          "period": "Jun 2021 - Des 2023"
+          "title": "Software Programmer",
+          "period": "Des 2019 - Sekarang"
         }
       ],
       "bullets": [
-        "Merancang dan mengoptimalkan layanan backend konkurensi tinggi, menangani jutaan permintaan dengan latensi minimal.",
-        "Mengembangkan alat CLI internal khusus untuk otomasi alur kerja penerapan dan pemantauan sistem, mengurangi tugas manual sebesar 60%.",
-        "Implementasi sistem antrean terdistribusi untuk pemrosesan latar belakang, memastikan konsistensi data andal di seluruh microservices.",
-        "Melakukan tuning aplikasi mendalam dan optimalisasi database untuk meningkatkan throughput sistem dan mempercepat waktu respons."
+        "Mengembangkan dan memelihara berbagai sistem internal berskala besar menggunakan Laravel dan Vue.js.",
+        "Merancang boilerplate aplikasi yang menjadi fondasi proyek baru, mencakup struktur folder, konfigurasi lingkungan, dan alur CI/CD.",
+        "Membangun fitur dan integrasi API RESTful antara frontend dan backend, serta memimpin migrasi antarmuka dari Bootstrap ke Tailwind CSS dan penerapan TypeScript.",
+        "Berkolaborasi dengan tim IT internal untuk debugging, optimasi performa, dan peluncuran fitur baru.",
+        "Membimbing pengembang junior dan menjaga standar penulisan kode tim dengan prinsip clean architecture."
       ]
     },
     {
@@ -66,6 +63,10 @@
     {
       "title": "Languages & Scripting",
       "content": "Go, PHP, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
+    },
+    {
+      "title": "Frameworks & Frontend",
+      "content": "Laravel, Vue.js, Tailwind CSS, Bootstrap, RESTful API"
     },
     {
       "title": "Backend & Architecture",
