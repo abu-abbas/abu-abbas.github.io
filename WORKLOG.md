@@ -1,5 +1,13 @@
 # Worklog
 
+## 2026-11-29 14:55 WIB
+- When: 2026-11-29 14:55 WIB
+- Done:
+  - Project Pilihan: P3K PW, New e-Office, Error Definition Framework, Sistem Akademis, Database Workbench (ID + EN). SIMPEG dihapus.
+- Next:
+  - bom-mastery belum masuk, nunggu deskripsi.
+- Ref: branch `claude/project-thread-p0d31n`
+
 ## 2026-11-29 14:50 WIB
 - When: 2026-11-29 14:50 WIB
 - Done:
