@@ -192,6 +192,9 @@
                   {{ cv.contact.github }}
                 </p>
                 <p class="hover:text-blue-500 transition-colors cursor-pointer">
+                  {{ cv.contact.linkedin }}
+                </p>
+                <p class="hover:text-blue-500 transition-colors cursor-pointer">
                   {{ cv.contact.website }}
                 </p>
               </div>

@@ -28,6 +28,7 @@ export type CVData = {
     email: string;
     phone: string;
     github: string;
+    linkedin: string;
     website: string;
   };
   experiences: Experience[];
