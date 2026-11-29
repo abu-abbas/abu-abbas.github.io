@@ -1,6 +1,14 @@
 {
   "name": "Wibowo Sulistiyo",
   "tagline": "Full Stack Developer yang membangun sistem internal pemerintahan berskala besar dengan arsitektur yang modular, terukur, dan mudah dipelihara. Antusias memakai AI coding agent untuk mempercepat pengembangan tanpa mengorbankan kualitas kode.",
+  "labels": {
+    "experience": "Pengalaman Kerja",
+    "projects": "Project Pilihan",
+    "contact": "Kontak",
+    "skills": "Skills",
+    "education": "Pendidikan",
+    "interests": "Interests"
+  },
   "contact": {
     "email": "wibowo.sulistiyo@gmail.com",
     "phone": "(+62) 813 1139 4800",
@@ -91,6 +99,10 @@
       "description": "Aplikasi desktop editor basis data ala Toad for Oracle: connection manager, schema browser, SQL editor, result grid dengan export, dan explain plan. Masih dalam pengembangan."
     }
   ],
+  "education": {
+    "school": "Universitas Budi Luhur Jakarta",
+    "degree": "Sarjana Ilmu Komputer, Teknologi Informasi"
+  },
   "interests": [
     "AI-assisted development",
     "Clean architecture",

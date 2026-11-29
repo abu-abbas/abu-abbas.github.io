@@ -3,6 +3,13 @@
     <div class="desk">
       <div class="toolbar no-print">
         <button
+          @click="toggleLang"
+          :title="lang === 'id' ? 'English version' : 'Versi Bahasa Indonesia'"
+          class="tool-btn tool-lang"
+        >
+          {{ lang === 'id' ? 'EN' : 'ID' }}
+        </button>
+        <button
           @click="toggleTheme"
           :title="isDark ? 'Tema terang' : 'Tema gelap'"
           class="tool-btn"
@@ -77,7 +84,7 @@
 
           <div class="cv-body">
             <main class="cv-main">
-              <h2 class="cv-section-title">Pengalaman Kerja</h2>
+              <h2 class="cv-section-title">{{ cv.labels.experience }}</h2>
               <div class="cv-timeline">
                 <section v-for="(exp, index) in cv.experiences" :key="index" class="cv-job">
                   <div v-for="(role, rIndex) in exp.roles" :key="rIndex" class="cv-job-head">
@@ -93,7 +100,7 @@
                 </section>
               </div>
               <section class="cv-block">
-                <h2 class="cv-section-title">Project Pilihan</h2>
+                <h2 class="cv-section-title">{{ cv.labels.projects }}</h2>
                 <div v-for="project in cv.selectedProjects" :key="project.title" class="cv-project">
                   <h3>{{ project.title }}</h3>
                   <p>{{ project.description }}</p>
@@ -103,7 +110,7 @@
 
             <aside class="cv-side">
               <section>
-                <h2 class="cv-section-title">Kontak</h2>
+                <h2 class="cv-section-title">{{ cv.labels.contact }}</h2>
                 <ul class="cv-contact">
                   <li>
                     <a :href="`mailto:${cv.contact.email}`">{{ cv.contact.email }}</a>
@@ -122,7 +129,7 @@
               </section>
 
               <section>
-                <h2 class="cv-section-title">Skills</h2>
+                <h2 class="cv-section-title">{{ cv.labels.skills }}</h2>
                 <div v-for="item in cv.skillGroups" :key="item.title" class="cv-side-item">
                   <h3>{{ item.title }}</h3>
                   <p>{{ item.content }}</p>
@@ -130,15 +137,15 @@
               </section>
 
               <section>
-                <h2 class="cv-section-title">Pendidikan</h2>
+                <h2 class="cv-section-title">{{ cv.labels.education }}</h2>
                 <div class="cv-side-item">
-                  <h3>Universitas Budi Luhur Jakarta</h3>
-                  <p>Bachelor of Computer Science, Information Technology</p>
+                  <h3>{{ cv.education.school }}</h3>
+                  <p>{{ cv.education.degree }}</p>
                 </div>
               </section>
 
               <section>
-                <h2 class="cv-section-title">Interests</h2>
+                <h2 class="cv-section-title">{{ cv.labels.interests }}</h2>
                 <ul class="cv-tags">
                   <li v-for="tag in cv.interests" :key="tag">{{ tag }}</li>
                 </ul>
@@ -155,14 +162,41 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { toJpeg } from 'html-to-image';
 import { jsPDF } from 'jspdf';
-import { cvData } from './data/cvData';
+import { cvByLang, type Lang } from './data/cvData';
 
 // A4 at 96 dpi. The sheet is always rendered at this exact size, so what is
 // on screen is what gets printed and exported.
 const A4_W = 794;
 const A4_H = 1123;
 
-const cv = cvData;
+const LANG_KEY = 'cv-lang-wibowo';
+const lang = ref<Lang>('id');
+const cv = computed(() => cvByLang[lang.value]);
+const applyLang = () => {
+  document.documentElement.lang = lang.value;
+  document.title = `${cv.value.name} - ${lang.value === 'id' ? 'CV' : 'Resume'}`;
+};
+const toggleLang = () => {
+  lang.value = lang.value === 'id' ? 'en' : 'id';
+  applyLang();
+  try {
+    localStorage.setItem(LANG_KEY, lang.value);
+  } catch {
+    /* storage unavailable */
+  }
+};
+const loadLang = () => {
+  const fromUrl = new URLSearchParams(window.location.search).get('lang');
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem(LANG_KEY);
+  } catch {
+    /* storage unavailable */
+  }
+  const pick = fromUrl ?? saved;
+  lang.value = pick === 'en' ? 'en' : 'id';
+  applyLang();
+};
 const sheet = ref<HTMLElement | null>(null);
 const scale = ref(1);
 const exporting = ref(false);
@@ -234,7 +268,7 @@ const downloadPDF = async () => {
 
     const pdf = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait', compress: true });
     pdf.addImage(image, 'JPEG', 0, 0, 210, 297, undefined, 'FAST');
-    pdf.save('CV_Wibowo_Sulistiyo.pdf');
+    pdf.save(`CV_Wibowo_Sulistiyo_${lang.value.toUpperCase()}.pdf`);
   } catch (err) {
     console.error('PDF Export failed:', err);
     alert('PDF Export gagal. Buka Console untuk detail error.');
@@ -247,6 +281,7 @@ const downloadPDF = async () => {
 
 onMounted(() => {
   loadTheme();
+  loadLang();
   fitToViewport();
   window.addEventListener('resize', fitToViewport);
 });

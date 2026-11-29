@@ -98,6 +98,11 @@ body {
   opacity: 0.5;
   cursor: progress;
 }
+.tool-lang {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
 .tool-btn svg {
   width: 20px;
   height: 20px;

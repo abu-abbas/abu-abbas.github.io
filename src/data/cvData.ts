@@ -1,4 +1,5 @@
-import rawCvData from './cvData.json';
+import rawEn from './cvData.en.json';
+import rawId from './cvData.id.json';
 
 export type Role = {
   title: string;
@@ -21,9 +22,20 @@ export type Project = {
   description: string;
 };
 
+export type Labels = {
+  experience: string;
+  projects: string;
+  contact: string;
+  skills: string;
+  education: string;
+  interests: string;
+};
+
 export type CVData = {
   name: string;
   tagline: string;
+  labels: Labels;
+  education: { school: string; degree: string };
   contact: {
     email: string;
     phone: string;
@@ -37,4 +49,9 @@ export type CVData = {
   interests: string[];
 };
 
-export const cvData = rawCvData as CVData;
+export type Lang = 'id' | 'en';
+
+export const cvByLang: Record<Lang, CVData> = {
+  id: rawId as CVData,
+  en: rawEn as CVData,
+};
