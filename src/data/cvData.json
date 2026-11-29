@@ -1,6 +1,6 @@
 {
   "name": "Wibowo Sulistiyo",
-  "tagline": "Full Stack Developer (Laravel & Vue.js) yang membangun sistem internal pemerintahan berskala besar dengan arsitektur yang modular, terukur, dan mudah dipelihara.",
+  "tagline": "Full Stack Developer yang membangun sistem internal pemerintahan berskala besar dengan arsitektur yang modular, terukur, dan mudah dipelihara. Antusias memakai AI coding agent untuk mempercepat pengembangan tanpa mengorbankan kualitas kode.",
   "contact": {
     "email": "wibowo.sulistiyo@gmail.com",
     "phone": "(+62) 813 1139 4800",
@@ -92,6 +92,7 @@
     }
   ],
   "interests": [
+    "AI-assisted development",
     "Clean architecture",
     "Desktop apps dengan Rust",
     "Developer tooling",
