@@ -12,8 +12,14 @@
     {
       "company": "Pemprov DKI Jakarta",
       "roles": [
-        { "title": "Senior Software Engineer", "period": "Jan 2024 - Sekarang" },
-        { "title": "Software Engineer", "period": "Jun 2021 - Des 2023" }
+        {
+          "title": "Senior Software Engineer",
+          "period": "Jan 2024 - Sekarang"
+        },
+        {
+          "title": "Software Engineer",
+          "period": "Jun 2021 - Des 2023"
+        }
       ],
       "bullets": [
         "Merancang dan mengoptimalkan layanan backend konkurensi tinggi, menangani jutaan permintaan dengan latensi minimal.",
@@ -23,13 +29,37 @@
       ]
     },
     {
-      "company": "Apple",
-      "roles": [{ "title": "UI Engineer Co-op", "period": "Juli - Des 2017" }],
+      "company": "PT Tabel Data Informatika",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Nov 2017 - Des 2018"
+        }
+      ],
       "bullets": [
-        "Mengembangkan aplikasi web interaktif untuk Apple Music menggunakan Ember dan SCSS.",
-        "Membangun Ekstensi Apple Music untuk Facebook Messenger memanfaatkan integrasi API internal Apple.",
-        "Merancang antarmuka pengguna widget pemutar web Apple Music untuk otorisasi pengguna dalam browser."
+        "Membangun Sistem Informasi Aset untuk Pemprov DKI Jakarta (sebagai vendor).",
+        "Membangun Sistem KSD Monev untuk Pemprov DKI Jakarta (sebagai vendor)."
       ]
+    },
+    {
+      "company": "PT Bank Bukopin Tbk",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Jun 2014 - Jun 2016"
+        }
+      ],
+      "bullets": ["Mengembangkan aplikasi di divisi e-channel."]
+    },
+    {
+      "company": "PT Raksa Baksya Sandika",
+      "roles": [
+        {
+          "title": "Programmer",
+          "period": "Mar 2012 - Jun 2014"
+        }
+      ],
+      "bullets": ["Mengembangkan perangkat lunak untuk sistem laboratorium."]
     }
   ],
   "skillGroups": [
