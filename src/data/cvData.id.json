@@ -87,16 +87,24 @@
   ],
   "selectedProjects": [
     {
-      "title": "SIMPEG",
-      "description": "Sinkronisasi data Plt dan riwayat pekerjaan pegawai pada sistem informasi kepegawaian."
+      "title": "P3K PW",
+      "description": "Modul penempatan PPPK Paruh Waktu untuk BKD dan perangkat daerah."
     },
     {
       "title": "New e-Office",
-      "description": "Pengembangan aplikasi e-office internal Pemprov DKI Jakarta dengan Laravel dan Vue.js."
+      "description": "Aplikasi e-office internal Pemprov DKI Jakarta (Laravel + Vue.js)."
+    },
+    {
+      "title": "Error Definition Framework",
+      "description": "Library PHP open source untuk standarisasi error aplikasi dengan enum dan attribute."
+    },
+    {
+      "title": "Sistem Akademis",
+      "description": "Aplikasi manajemen akademik untuk sekolah."
     },
     {
       "title": "Database Workbench (Rust + GPUI)",
-      "description": "Aplikasi desktop editor basis data ala Toad for Oracle: connection manager, schema browser, SQL editor, result grid dengan export, dan explain plan. Masih dalam pengembangan."
+      "description": "Editor basis data desktop ala Toad for Oracle. Masih dalam pengembangan."
     }
   ],
   "education": {

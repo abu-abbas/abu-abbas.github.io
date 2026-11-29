@@ -87,16 +87,24 @@
   ],
   "selectedProjects": [
     {
-      "title": "SIMPEG",
-      "description": "Syncs acting staff (Plt) data and job history in the staff system."
+      "title": "P3K PW",
+      "description": "Placement module for part-time government staff (PPPK Paruh Waktu)."
     },
     {
       "title": "New e-Office",
-      "description": "Internal office app for the Jakarta government, built with Laravel and Vue.js."
+      "description": "Internal office app for the Jakarta government (Laravel + Vue.js)."
+    },
+    {
+      "title": "Error Definition Framework",
+      "description": "Open source PHP library to define and standardize app errors with enums and attributes."
+    },
+    {
+      "title": "Sistem Akademis",
+      "description": "School management app for academic data."
     },
     {
       "title": "Database Workbench (Rust + GPUI)",
-      "description": "Desktop database tool like Toad for Oracle: connections, tables, SQL editor, export results, and explain plan. Still in progress."
+      "description": "Desktop database tool like Toad for Oracle. Still in progress."
     }
   ],
   "education": {
