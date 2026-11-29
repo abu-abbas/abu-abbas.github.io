@@ -62,7 +62,7 @@
   "skillGroups": [
     {
       "title": "Languages & Scripting",
-      "content": "Go, PHP, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
+      "content": "PHP, Rust, Go, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
     },
     {
       "title": "Frameworks & Frontend",
@@ -79,20 +79,27 @@
   ],
   "selectedProjects": [
     {
-      "title": "Custom CLI Automation Kit",
-      "description": "Alat terminal berbasis Go untuk otomatisasi scaffolding microservices dan konfigurasi lingkungan kerja."
+      "title": "SIPKD",
+      "description": "Integrasi API dan pengembangan fitur untuk sistem informasi pengelolaan keuangan daerah."
     },
     {
-      "title": "High-Throughput Queue Manager",
-      "description": "Layanan khusus untuk menangani pemrosesan pekerjaan asinkron masif dengan logika retry tingkat lanjut."
+      "title": "SIMPEG",
+      "description": "Sinkronisasi data Plt dan riwayat pekerjaan pegawai pada sistem informasi kepegawaian."
+    },
+    {
+      "title": "New e-Office",
+      "description": "Pengembangan aplikasi e-office internal Pemprov DKI Jakarta dengan Laravel dan Vue.js."
+    },
+    {
+      "title": "Database Workbench (Rust + GPUI)",
+      "description": "Aplikasi desktop editor basis data ala Toad for Oracle: connection manager, schema browser, SQL editor, result grid dengan export, dan explain plan. Masih dalam pengembangan."
     }
   ],
   "interests": [
-    "Backend architecture",
-    "Distributed systems",
-    "Distributed queues",
-    "CLI tools",
-    "Shell scripting",
-    "Clean architecture"
+    "Clean architecture",
+    "Desktop apps dengan Rust",
+    "Developer tooling",
+    "UI yang clean dan minimalis",
+    "Optimasi query SQL"
   ]
 }

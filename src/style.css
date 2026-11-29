@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * The CV is drawn on a fixed A4 sheet (794 x 1123 px at 96 dpi). Screen,
+ * print and PDF export all render this same sheet, so the output is
+ * identical everywhere. Colors live here as tokens.
+ */
+:root {
+  /* Warm Ivory x Forest Green x Tangerine */
+  --ink: #1f2420;
+  --ink-2: #3b423d;
+  --muted: #646b64;
+  --accent: #245c3f;
+  --pop: #e2742b;
+  --ivory: #f6f1e6;
+  --rule: #ddd5c4;
+  --paper: #fffdf8;
+  --desk: #e9e4d8;
+}
+
 [v-cloak] {
   display: none;
 }
@@ -9,137 +27,328 @@
 * {
   box-sizing: border-box;
 }
+
+html,
 body {
-  font-family: 'Inter', sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: 'cv02', 'cv05', 'cv08', 'cv11';
   margin: 0;
   padding: 0;
+  background: var(--desk);
 }
 
-.name-heading {
-  letter-spacing: -0.06em;
-  line-height: 0.85;
+body {
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  color: var(--ink-2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
-.text-content {
+
+/* ---------- Desk (screen only) ---------- */
+
+.desk {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px 48px;
+}
+
+.toolbar {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tool-btn {
+  display: flex;
+  height: 40px;
+  width: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.tool-btn:hover {
+  background: var(--ivory);
+  color: var(--accent);
+}
+.tool-btn:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+.tool-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.sheet-frame {
+  position: relative;
+  flex: none;
+}
+
+@media (max-width: 900px) {
+  .desk {
+    padding-top: 16px;
+  }
+  .toolbar {
+    position: static;
+    flex-direction: row;
+    align-self: flex-end;
+    margin-bottom: 12px;
+  }
+}
+
+/* ---------- Sheet ---------- */
+
+.sheet {
+  width: 794px;
+  height: 1123px;
+  overflow: hidden;
+  transform-origin: top left;
+  background: var(--paper);
+  box-shadow: 0 1px 3px rgb(31 36 32 / 0.14);
+  display: flex;
+  flex-direction: column;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.cv-header {
+  padding: 40px 48px 20px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.cv-name {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.cv-tagline {
+  margin: 10px 0 0;
+  max-width: 60ch;
   font-size: 13.5px;
-  line-height: 1.4;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
 }
-.text-bullet {
-  font-size: 11.5px;
-  line-height: 1.55;
+
+.cv-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 252px;
+  min-height: 0;
 }
-.text-sidebar {
+
+.cv-main {
+  padding: 26px 32px 32px 48px;
+}
+
+.cv-side {
+  padding: 26px 32px 32px 24px;
+  background: var(--ivory);
+}
+
+.cv-side > section + section {
+  margin-top: 18px;
+}
+
+.cv-section-title {
+  margin: 0 0 12px;
   font-size: 11px;
-  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
-.pdf-export-container {
-  width: 794px !important;
-  min-width: 794px !important;
-  max-width: 794px !important;
-  background: #fff !important;
-  color: #1e1f20 !important;
-  margin: 0 auto !important;
+/* Experience */
+
+.cv-job + .cv-job {
+  margin-top: 18px;
 }
 
-.pdf-export-container.no-tailwind-padding {
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
+.cv-job-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.pdf-export-inner {
-  padding: 40px 48px !important;
+.cv-job-head h3 {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.35;
+  font-weight: 400;
 }
 
-.pdf-export-inner .space-y-12 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 1.4rem !important;
-}
-.pdf-export-inner .space-y-8 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 1.1rem !important;
-}
-.pdf-export-inner .space-y-6 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 1rem !important;
-}
-.pdf-export-inner .space-y-3 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 0.5rem !important;
-}
-.pdf-export-inner .space-y-2 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 0.35rem !important;
+.cv-company {
+  display: block;
+  font-weight: 700;
+  color: var(--ink);
 }
 
-.pdf-export-inner .text-bullet {
-  line-height: 1.45 !important;
-}
-.pdf-export-inner .text-sidebar {
-  line-height: 1.28 !important;
+.cv-role {
+  color: var(--ink-2);
 }
 
-.pdf-export-inner,
-.pdf-export-inner * {
-  -webkit-print-color-adjust: exact !important;
-  print-color-adjust: exact !important;
+.cv-period {
+  flex: none;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 10.5px;
+  color: var(--muted);
+  white-space: nowrap;
 }
 
-.pdf-export-inner p,
-.pdf-export-inner li,
-.pdf-export-inner span,
-.pdf-export-inner a {
-  opacity: 1 !important;
-  color: #2b2b2b !important;
+.cv-bullets {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.pdf-export-inner h1,
-.pdf-export-inner h2,
-.pdf-export-inner h3 {
-  opacity: 1 !important;
-  color: #1e1f20 !important;
+.cv-bullets li {
+  display: flex;
+  gap: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
 }
 
-.pdf-export-inner .text-\[10\.5px\] {
-  opacity: 1 !important;
-  color: #555 !important;
+.cv-bullets li + li {
+  margin-top: 3px;
 }
 
-.pdf-export-inner .grid {
-  display: grid !important;
-  grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
-  width: 100% !important;
-  gap: 2.25rem !important;
+.cv-bullets li::before {
+  content: '';
+  flex: none;
+  margin: 7px 0 0 2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: var(--pop);
 }
 
-.pdf-export-inner #interests-section p {
-  font-size: 10px !important;
-  line-height: 1.22 !important;
-  display: block !important;
-  margin-top: 0.3rem !important;
-  color: #2b2b2b !important;
-  opacity: 1 !important;
-  overflow: visible !important;
+.cv-block {
+  margin-top: 24px;
 }
 
-.pdf-export-inner #interests-section {
-  break-inside: avoid !important;
-  page-break-inside: avoid !important;
-  overflow: visible !important;
+.cv-project + .cv-project {
+  margin-top: 9px;
 }
 
-.pdf-export-inner .md\\:col-span-8 {
-  grid-column: span 8 / span 8 !important;
+.cv-project h3 {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--ink);
 }
-.pdf-export-inner .md\\:col-span-4 {
-  grid-column: span 4 / span 4 !important;
+
+.cv-project p {
+  margin: 1px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
 }
+
+/* Sidebar */
+
+.cv-contact {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.cv-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+.cv-contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.cv-side-item + .cv-side-item {
+  margin-top: 10px;
+}
+
+.cv-side-item h3 {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cv-side-item p {
+  margin: 2px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+.cv-tags {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.cv-tags li {
+  font-size: 10.5px;
+  line-height: 1.4;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  color: var(--ink-2);
+}
+
+/* ---------- Print ---------- */
 
 @media print {
   @page {
-    margin: 0;
     size: A4;
+    margin: 0;
+  }
+  html,
+  body {
+    background: var(--paper);
   }
   .no-print {
     display: none !important;
+  }
+  .desk {
+    padding: 0;
+    min-height: 0;
+    display: block;
+  }
+  .sheet-frame {
+    width: 794px !important;
+    height: 1123px !important;
+  }
+  .sheet {
+    transform: none !important;
+    box-shadow: none;
   }
 }
