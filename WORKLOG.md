@@ -1,5 +1,12 @@
 # Worklog
 
+## 2026-12-01 21:43 WIB
+- When: 2026-12-01 21:43 WIB
+- Done:
+  - Mengoreksi jenjang, program studi, dan fakultas pada kedua versi CV sesuai dokumen pendidikan.
+- Next:
+  - Tinjau koreksi pendidikan di PR.
+
 ## 2026-12-01 21:36 WIB
 - When: 2026-12-01 21:36 WIB
 - Done:
