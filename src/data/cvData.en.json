@@ -1,13 +1,13 @@
 {
   "name": "Wibowo Sulistiyo",
-  "tagline": "Full Stack Developer. I build big internal systems for the Jakarta government. I like clean code that is easy to change. I use AI coding tools to work faster.",
+  "profession": "Full-stack Software Engineer",
+  "tagline": "I build and maintain internal systems for the Jakarta Provincial Government. My teammates often come to me with slow queries and unfamiliar errors. I also build components and tools that developers can share.",
   "labels": {
     "experience": "Work Experience",
-    "projects": "Selected Projects",
+    "projects": "Selected contributions",
     "contact": "Contact",
     "skills": "Skills",
-    "education": "Education",
-    "interests": "Interests"
+    "education": "Education"
   },
   "contact": {
     "email": "wibowo.sulistiyo@gmail.com",
@@ -26,11 +26,9 @@
         }
       ],
       "bullets": [
-        "Build and look after big internal systems with Laravel and Vue.js.",
-        "Made the starter template for new projects: folders, setup, and CI/CD.",
-        "Build features and REST APIs. Moved the UI from Bootstrap to Tailwind CSS and started using TypeScript.",
-        "Work with the IT team to fix bugs, make apps faster, and release new features.",
-        "Help junior developers and keep the team's code clean."
+        "Built the e-Office document workflow, including placeholder checks in Word files, PDF conversion, and electronic signatures.",
+        "Created a project template with environment settings and a CI/CD pipeline for the team.",
+        "Led the move to Tailwind CSS and the adoption of TypeScript, and mentored junior developers."
       ]
     },
     {
@@ -42,8 +40,7 @@
         }
       ],
       "bullets": [
-        "Built an asset management system for the Jakarta government (as a vendor).",
-        "Built the KSD Monev monitoring system for the Jakarta government (as a vendor)."
+        "Built asset management and KSD monitoring systems for the Jakarta Provincial Government."
       ]
     },
     {
@@ -69,54 +66,38 @@
   ],
   "skillGroups": [
     {
-      "title": "Languages & Scripting",
-      "content": "PHP, Rust, Go, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
+      "title": "Languages",
+      "content": "PHP, TypeScript, JavaScript, Go, Rust"
     },
     {
-      "title": "Frameworks & Frontend",
-      "content": "Laravel, Vue.js, Tailwind CSS, Bootstrap, RESTful API"
+      "title": "Web and integration",
+      "content": "Laravel, Vue.js, REST API, queue workers"
     },
     {
-      "title": "Backend & Architecture",
-      "content": "Clean Architecture, Microservices, Distributed Queues (Redis/RabbitMQ), Performance Tuning"
+      "title": "Databases",
+      "content": "SQLite, Oracle, MySQL, PostgreSQL"
     },
     {
-      "title": "Infrastructure & CLI",
-      "content": "Linux/Unix, Docker, Git, Vim, Custom CLI Tooling, CI/CD Pipelines"
+      "title": "Infrastructure",
+      "content": "Linux, Docker, Git, CI/CD"
     }
   ],
   "selectedProjects": [
     {
-      "title": "P3K PW",
-      "description": "Placement module for part-time government staff (PPPK Paruh Waktu)."
-    },
-    {
-      "title": "New e-Office",
-      "description": "Internal office app for the Jakarta government (Laravel + Vue.js)."
+      "title": "PBI-BPJS DKI Jakarta",
+      "description": "Optimized inserts for matching 4.6 million civil registry records from Disdukcapil. In a local benchmark, increasing the batch size from 100,000 to 1 million rows cut insert time by about 43%."
     },
     {
       "title": "Error Definition Framework",
-      "description": "Open source PHP library to define and standardize app errors with enums and attributes."
+      "description": "Built a PHP library so API, web, and mobile developers can use the same definitions for error codes."
     },
     {
-      "title": "Sistem Akademis",
-      "description": "School management app for academic data."
-    },
-    {
-      "title": "Database Workbench (Rust + GPUI)",
-      "description": "Desktop database tool like Toad for Oracle. Still in progress."
+      "title": "P3K PW · Part-time government staff placement",
+      "description": "Built the admin dashboard and all its components using TypeScript in strict mode. Created shared form components to keep input behavior consistent throughout the dashboard."
     }
   ],
   "education": {
     "school": "Universitas Budi Luhur Jakarta",
     "degree": "Bachelor of Computer Science, Information Technology"
-  },
-  "interests": [
-    "AI-assisted development",
-    "Clean architecture",
-    "Desktop apps in Rust",
-    "Developer tools",
-    "Clean, simple UI",
-    "SQL performance"
-  ]
+  }
 }

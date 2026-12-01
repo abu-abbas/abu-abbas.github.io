@@ -28,11 +28,11 @@ export type Labels = {
   contact: string;
   skills: string;
   education: string;
-  interests: string;
 };
 
 export type CVData = {
   name: string;
+  profession: string;
   tagline: string;
   labels: Labels;
   education: { school: string; degree: string };
@@ -46,7 +46,6 @@ export type CVData = {
   experiences: Experience[];
   skillGroups: SkillGroup[];
   selectedProjects: Project[];
-  interests: string[];
 };
 
 export type Lang = 'id' | 'en';

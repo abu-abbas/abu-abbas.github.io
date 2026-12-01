@@ -1,13 +1,13 @@
 {
   "name": "Wibowo Sulistiyo",
-  "tagline": "Full Stack Developer yang membangun sistem internal pemerintahan berskala besar dengan arsitektur yang modular, terukur, dan mudah dipelihara. Antusias memakai AI coding agent untuk mempercepat pengembangan tanpa mengorbankan kualitas kode.",
+  "profession": "Full-stack Software Engineer",
+  "tagline": "Saya membangun dan merawat sistem internal Pemprov DKI Jakarta. Di tim, saya sering membantu menelusuri query lambat dan error yang sulit didiagnosis. Saya juga membuat komponen dan alat yang bisa dipakai bersama oleh developer.",
   "labels": {
     "experience": "Pengalaman Kerja",
-    "projects": "Project Pilihan",
+    "projects": "Kontribusi pilihan",
     "contact": "Kontak",
-    "skills": "Skills",
-    "education": "Pendidikan",
-    "interests": "Interests"
+    "skills": "Keahlian",
+    "education": "Pendidikan"
   },
   "contact": {
     "email": "wibowo.sulistiyo@gmail.com",
@@ -26,11 +26,9 @@
         }
       ],
       "bullets": [
-        "Mengembangkan dan memelihara berbagai sistem internal berskala besar menggunakan Laravel dan Vue.js.",
-        "Merancang boilerplate aplikasi yang menjadi fondasi proyek baru, mencakup struktur folder, konfigurasi lingkungan, dan alur CI/CD.",
-        "Membangun fitur dan integrasi API RESTful antara frontend dan backend, serta memimpin migrasi antarmuka dari Bootstrap ke Tailwind CSS dan penerapan TypeScript.",
-        "Berkolaborasi dengan tim IT internal untuk debugging, optimasi performa, dan peluncuran fitur baru.",
-        "Membimbing pengembang junior dan menjaga standar penulisan kode tim dengan prinsip clean architecture."
+        "Mengembangkan alur dokumen e-Office, dari pemeriksaan placeholder pada dokumen Word dan konversi ke PDF hingga integrasi tanda tangan elektronik.",
+        "Merancang template proyek dengan konfigurasi lingkungan dan alur CI/CD yang siap dipakai tim.",
+        "Memimpin migrasi antarmuka ke Tailwind CSS dan penerapan TypeScript serta membimbing developer junior."
       ]
     },
     {
@@ -41,10 +39,7 @@
           "period": "Nov 2017 - Des 2018"
         }
       ],
-      "bullets": [
-        "Membangun Sistem Informasi Aset untuk Pemprov DKI Jakarta (sebagai vendor).",
-        "Membangun Sistem KSD Monev untuk Pemprov DKI Jakarta (sebagai vendor)."
-      ]
+      "bullets": ["Membangun sistem informasi aset dan pemantauan KSD untuk Pemprov DKI Jakarta."]
     },
     {
       "company": "PT Bank Bukopin Tbk",
@@ -69,54 +64,38 @@
   ],
   "skillGroups": [
     {
-      "title": "Languages & Scripting",
-      "content": "PHP, Rust, Go, TypeScript, JavaScript (ES6+), Shell Scripting (Bash/Zsh), Oracle, MySQL, PostgreSQL"
+      "title": "Bahasa pemrograman",
+      "content": "PHP, TypeScript, JavaScript, Go, Rust"
     },
     {
-      "title": "Frameworks & Frontend",
-      "content": "Laravel, Vue.js, Tailwind CSS, Bootstrap, RESTful API"
+      "title": "Web dan integrasi",
+      "content": "Laravel, Vue.js, REST API, queue workers"
     },
     {
-      "title": "Backend & Architecture",
-      "content": "Clean Architecture, Microservices, Distributed Queues (Redis/RabbitMQ), Performance Tuning"
+      "title": "Basis data",
+      "content": "SQLite, Oracle, MySQL, PostgreSQL"
     },
     {
-      "title": "Infrastructure & CLI",
-      "content": "Linux/Unix, Docker, Git, Vim, Custom CLI Tooling, CI/CD Pipelines"
+      "title": "Infrastruktur",
+      "content": "Linux, Docker, Git, CI/CD"
     }
   ],
   "selectedProjects": [
     {
-      "title": "P3K PW",
-      "description": "Modul penempatan PPPK Paruh Waktu untuk BKD dan perangkat daerah."
-    },
-    {
-      "title": "New e-Office",
-      "description": "Aplikasi e-office internal Pemprov DKI Jakarta (Laravel + Vue.js)."
+      "title": "PBI-BPJS DKI Jakarta",
+      "description": "Mengoptimalkan tahap insert untuk pemadanan 4,6 juta entri data Disdukcapil. Dalam uji lokal, menaikkan ukuran batch dari 100 ribu ke 1 juta baris memangkas waktu insert sekitar 43%."
     },
     {
       "title": "Error Definition Framework",
-      "description": "Library PHP open source untuk standarisasi error aplikasi dengan enum dan attribute."
+      "description": "Membuat library PHP agar tim dapat memakai acuan kode error yang sama di API, web, dan aplikasi mobile."
     },
     {
-      "title": "Sistem Akademis",
-      "description": "Aplikasi manajemen akademik untuk sekolah."
-    },
-    {
-      "title": "Database Workbench (Rust + GPUI)",
-      "description": "Editor basis data desktop ala Toad for Oracle. Masih dalam pengembangan."
+      "title": "P3K PW · Penempatan PPPK Paruh Waktu",
+      "description": "Membangun dashboard admin dan seluruh komponennya dengan TypeScript dalam mode strict. Membuat komponen form bersama agar perilaku input konsisten di seluruh dashboard."
     }
   ],
   "education": {
     "school": "Universitas Budi Luhur Jakarta",
     "degree": "Sarjana Ilmu Komputer, Teknologi Informasi"
-  },
-  "interests": [
-    "AI-assisted development",
-    "Clean architecture",
-    "Desktop apps dengan Rust",
-    "Developer tooling",
-    "UI yang clean dan minimalis",
-    "Optimasi query SQL"
-  ]
+  }
 }

@@ -155,9 +155,14 @@ body {
   text-wrap: balance;
 }
 
+.cv-profession {
+  margin: 6px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
 .cv-tagline {
   margin: 10px 0 0;
-  max-width: 60ch;
   font-size: 13.5px;
   line-height: 1.5;
   color: var(--ink-2);
@@ -323,25 +328,6 @@ body {
   line-height: 1.5;
   color: var(--ink-2);
   text-wrap: pretty;
-}
-
-.cv-tags {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-}
-
-.cv-tags li {
-  font-size: 10.5px;
-  line-height: 1.4;
-  padding: 2px 8px;
-  border-radius: 9999px;
-  background: var(--paper);
-  border: 1px solid var(--rule);
-  color: var(--ink-2);
 }
 
 /* ---------- Print ---------- */

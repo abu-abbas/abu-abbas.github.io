@@ -79,6 +79,7 @@
         <article id="cv-sheet" ref="sheet" class="sheet" :style="sheetStyle">
           <header class="cv-header">
             <h1 class="cv-name">{{ cv.name }}</h1>
+            <p class="cv-profession">{{ cv.profession }}</p>
             <p class="cv-tagline">{{ cv.tagline }}</p>
           </header>
 
@@ -142,13 +143,6 @@
                   <h3>{{ cv.education.school }}</h3>
                   <p>{{ cv.education.degree }}</p>
                 </div>
-              </section>
-
-              <section>
-                <h2 class="cv-section-title">{{ cv.labels.interests }}</h2>
-                <ul class="cv-tags">
-                  <li v-for="tag in cv.interests" :key="tag">{{ tag }}</li>
-                </ul>
               </section>
             </aside>
           </div>

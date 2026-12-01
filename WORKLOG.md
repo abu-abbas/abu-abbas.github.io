@@ -1,5 +1,13 @@
 # Worklog
 
+## 2026-12-01 21:36 WIB
+- When: 2026-12-01 21:36 WIB
+- Done:
+  - Menyelaraskan profil, pengalaman, kontribusi pilihan, dan keahlian pada CV Indonesia dan Inggris.
+  - Memperlebar ringkasan profil dan memverifikasi hasil cetak serta ekspor PDF satu halaman A4.
+- Next:
+  - Tinjau perubahan di PR ke branch `source`.
+
 ## 2026-11-29 14:55 WIB
 - When: 2026-11-29 14:55 WIB
 - Done:
